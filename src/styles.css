@@ -1,0 +1,101 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.panel {
+  border: 1px solid currentColor;
+  padding: 1rem;
+  margin-block: 1rem;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+legend {
+  font-weight: 600;
+}
+
+label {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.muted {
+  opacity: 0.65;
+}
+
+.notice {
+  border-left: 4px solid currentColor;
+  padding-left: 0.75rem;
+}
+
+.error {
+  font-weight: 600;
+}
+
+.verdict {
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  padding: 0 0.4rem;
+}
+
+.verdict-supported {
+  background: #d7f5dd;
+  color: #14532d;
+}
+
+.verdict-partial {
+  background: #fff3cd;
+  color: #664d03;
+}
+
+.verdict-unsupported {
+  background: #fbdcdc;
+  color: #7f1d1d;
+}
+
+.findings {
+  padding-left: 1.1rem;
+}
+
+.findings li {
+  margin-bottom: 0.6rem;
+}
+
+.severity {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  padding: 0 0.3rem;
+}
+
+.stages {
+  padding-left: 1.4rem;
+}
+
+.stage-done {
+  opacity: 0.6;
+}
+
+.stage-running {
+  font-weight: 700;
+}
+
+.stage-pending {
+  opacity: 0.45;
+}
